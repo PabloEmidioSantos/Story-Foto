@@ -31,11 +31,11 @@
     <script src="./script.js" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-    <header class="site-header" id="topo">
-      <div class="container header-inner">
-        <a class="brand" href="#inicio" aria-label="Story-Photo — início">
-          <span class="brand-mark" aria-hidden="true">
+    <a class="accessibility-skip-link" href="#main-content">Pular para o conteúdo</a>
+    <header class="sticky-site-header" id="page-top">
+      <div class="site-layout-container site-header-layout">
+        <a class="story-photo-brand" href="#home" aria-label="Story-Photo — início">
+          <span class="story-photo-brand-symbol" aria-hidden="true">
             <svg viewBox="0 0 42 42" fill="none">
               <rect x="2" y="2" width="38" height="38" rx="13" stroke="currentColor" stroke-width="2.4" />
               <circle cx="21" cy="21" r="7" stroke="currentColor" stroke-width="2.4" />
@@ -43,167 +43,180 @@
               <path d="M21 7v4M21 31v4M7 21h4M31 21h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
             </svg>
           </span>
-          <span class="brand-name">story<span>-</span>photo<small>momentos que ficam</small></span>
+          <span class="story-photo-brand-wordmark">story<span>-</span>photo<small>momentos que ficam</small></span>
         </a>
 
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menu">
-          <span></span><span></span>
-        </button>
-
-        <nav class="primary-nav" id="primary-nav" aria-label="Navegação principal">
-          <a href="#inicio">Início</a>
-          <a href="#servicos">Serviços</a>
-          <a href="#galeria">Galeria</a>
-          <a href="#sobre">Sobre</a>
-          <a href="#contato">Contato</a>
-          <a class="button button-small button-dark nav-cta" href="#orcamentos">Solicitar orçamento <span aria-hidden="true">↗</span></a>
+        <nav class="site-primary-navigation" id="site-primary-navigation" aria-label="Navegação principal">
+          <a href="#home">Início</a>
+          <a href="#service-offerings-section">Serviços</a>
+          <a href="#event-gallery-section">Galeria</a>
+          <a href="#company-story-section">Sobre</a>
+          <a href="#contact-cta-section">Contato</a>
+          <a class="action-button action-button--compact action-button--dark site-navigation-quote-link" href="#service-pricing-section">Solicitar orçamento <span aria-hidden="true">↗</span></a>
         </nav>
+
+        <div class="site-header-controls">
+          <button
+            class="appearance-theme-toggle"
+            id="appearance-theme-toggle"
+            type="button"
+            aria-label="Ativar modo escuro"
+            aria-pressed="false"
+            title="Ativar modo escuro"
+          >
+            <span class="appearance-theme-toggle-icon" aria-hidden="true">☾</span>
+            <span class="appearance-theme-toggle-label">Modo escuro</span>
+          </button>
+          <button class="mobile-navigation-toggle" type="button" aria-expanded="false" aria-controls="site-primary-navigation" aria-label="Abrir menu">
+            <span></span><span></span>
+          </button>
+        </div>
       </div>
     </header>
 
-    <main id="conteudo">
-      <section class="hero section-shell" id="inicio">
-        <div class="container hero-layout">
-          <div class="hero-copy reveal">
-            <span class="eyebrow"><span class="eyebrow-line"></span> Experiências para celebrar</span>
+    <main id="main-content">
+      <section class="home-hero-section home-hero-section-shell" id="home">
+        <div class="site-layout-container home-hero-layout">
+          <div class="home-hero-copy scroll-reveal">
+            <span class="home-hero-eyebrow"><span class="home-hero-eyebrow-rule"></span> Experiências para celebrar</span>
             <h1>Seu evento.<br />Seu momento.<br /><span>Uma história</span><br /><span>para guardar.</span></h1>
-            <p class="hero-description">
+            <p class="home-hero-description">
               Transformamos momentos especiais em lembranças inesquecíveis com experiências interativas de fotografia e vídeo 360°.
             </p>
-            <div class="hero-actions">
-              <a class="button button-coral" href="#servicos">Conheça os serviços <span aria-hidden="true">↗</span></a>
-              <a class="text-link" href="#orcamentos">Solicite seu orçamento <span aria-hidden="true">→</span></a>
+            <div class="home-hero-actions">
+              <a class="action-button action-button--coral" href="#service-offerings-section">Conheça os serviços <span aria-hidden="true">↗</span></a>
+              <a class="in-page-action-link" href="#service-pricing-section">Solicite seu orçamento <span aria-hidden="true">→</span></a>
             </div>
-            <div class="hero-note">
-              <span class="note-spark" aria-hidden="true">✳</span>
+            <div class="home-hero-note">
+              <span class="home-hero-note-icon" aria-hidden="true">✳</span>
               <span>Mais do que fotos: uma experiência para todo mundo.</span>
             </div>
           </div>
 
-          <div class="hero-visual reveal reveal-delay-1">
-            <div class="hero-image-frame">
+          <div class="home-hero-visual scroll-reveal scroll-reveal--delay-1">
+            <div class="home-hero-image-frame">
               <img
-                class="hero-image"
+                class="home-hero-image"
                 src="./imagens/img1.jpeg"
                 alt="Casal celebrando rodeado por amigos em uma festa especial"
                 fetchpriority="high"
               />
             </div>
-            <div class="hero-image-overlay"></div>
-            <div class="hero-sticker" aria-label="Momentos para reviver">
+            <div class="home-hero-image-overlay"></div>
+            <div class="home-hero-sticker" aria-label="Momentos para reviver">
               <span aria-hidden="true">✳</span>
               <small>momentos<br />para reviver</small>
             </div>
-            <div class="hero-caption">
-              <span class="caption-dot"></span>
+            <div class="home-hero-image-caption">
+              <span class="home-hero-caption-marker"></span>
               <span>O melhor da festa acontece junto.</span>
             </div>
-            <span class="hero-outline" aria-hidden="true"></span>
+            <span class="home-hero-outline" aria-hidden="true"></span>
           </div>
         </div>
-        <div class="hero-bottom container">
+        <div class="home-hero-footer site-layout-container">
           <span>Fotografia que aproxima. Vídeos que surpreendem.</span>
-          <a href="#servicos" aria-label="Rolar para conhecer os serviços">ROLE PARA DESCOBRIR <span aria-hidden="true">↓</span></a>
+          <a href="#service-offerings-section" aria-label="Rolar para conhecer os serviços">ROLE PARA DESCOBRIR <span aria-hidden="true">↓</span></a>
         </div>
       </section>
 
-      <section class="intro section-pad" aria-labelledby="intro-title">
-        <div class="container intro-layout reveal">
-          <span class="section-index">01 / O que fazemos</span>
-          <h2 id="intro-title">A festa passa.<br /><span>A sensação fica.</span></h2>
+      <section class="introduction-section section-vertical-spacing" aria-labelledby="introduction-section-title">
+        <div class="site-layout-container introduction-content-layout scroll-reveal">
+          <span class="content-section-label">01 / O que fazemos</span>
+          <h2 id="introduction-section-title">A festa passa.<br /><span>A sensação fica.</span></h2>
           <p>Tem coisa melhor do que viver um momento especial? Tem: levar um pedacinho dele com você. Criamos experiências gostosas de participar e ainda melhores de recordar.</p>
         </div>
       </section>
 
-      <section class="services section-pad" id="servicos" aria-labelledby="services-title">
-        <div class="container">
-          <div class="section-heading reveal">
+      <section class="service-offerings-section section-vertical-spacing" id="service-offerings-section" aria-labelledby="service-offerings-title">
+        <div class="site-layout-container">
+          <div class="content-section-heading scroll-reveal">
             <div>
-              <span class="section-index">02 / Nossas experiências</span>
-              <h2 id="services-title">Do clique ao giro,<br /><span>tem diversão em cada detalhe.</span></h2>
+              <span class="content-section-label">02 / Nossas experiências</span>
+              <h2 id="service-offerings-title">Do clique ao giro,<br /><span>tem diversão em cada detalhe.</span></h2>
             </div>
             <p>Duas formas de tirar os convidados da rotina e colocar todo mundo dentro da lembrança.</p>
           </div>
 
-          <article class="service-card service-card-photo reveal">
-            <div class="service-image-wrap">
+          <article class="service-offering-card scroll-reveal">
+            <div class="service-offering-image">
               <img
                 src="./imagens/img2.jpeg"
                 alt="Convidados comemorando juntos em uma festa cheia de cor"
                 loading="lazy"
               />
-              <span class="image-label">01 — Totem fotográfico</span>
+              <span class="service-offering-image-label">01 — Totem fotográfico</span>
             </div>
-            <div class="service-content">
-              <span class="service-kicker">Um clique, mil histórias</span>
+            <div class="service-offering-details">
+              <span class="service-offering-eyebrow">Um clique, mil histórias</span>
               <h3>Totem<br />Fotográfico</h3>
               <p>Um cantinho da festa que vira ponto de encontro. Os convidados registram momentos espontâneos e levam para casa uma recordação especial da ocasião.</p>
-              <ul class="benefit-list">
+              <ul class="service-offering-benefits-list">
                 <li><span aria-hidden="true">✳</span> Interação que reúne os convidados</li>
                 <li><span aria-hidden="true">✳</span> Lembranças personalizadas para a ocasião</li>
                 <li><span aria-hidden="true">✳</span> Diversão para diferentes celebrações</li>
               </ul>
-              <a class="text-link" href="#orcamentos">Quero saber mais <span aria-hidden="true">→</span></a>
+              <a class="in-page-action-link" href="#service-pricing-section">Quero saber mais <span aria-hidden="true">→</span></a>
             </div>
-            <span class="service-watermark" aria-hidden="true">01</span>
+            <span class="service-offering-number-decoration" aria-hidden="true">01</span>
           </article>
 
-          <article class="service-card service-card-360 reveal">
-            <div class="service-image-wrap">
+          <article class="service-offering-card service-offering-card--360-video scroll-reveal">
+            <div class="service-offering-image">
               <img
                 src="./imagens/img3.jpeg"
                 alt="Pista iluminada e convidados aproveitando um evento"
                 loading="lazy"
               />
-              <span class="image-label">02 — Plataforma 360°</span>
-              <span class="image-orbit" aria-hidden="true">360°</span>
+              <span class="service-offering-image-label">02 — Plataforma 360°</span>
+              <span class="service-360-image-badge" aria-hidden="true">360°</span>
             </div>
-            <div class="service-content">
-              <span class="service-kicker">Sua festa em outro ângulo</span>
+            <div class="service-offering-details">
+              <span class="service-offering-eyebrow">Sua festa em outro ângulo</span>
               <h3>Plataforma<br />360°</h3>
               <p>Uma experiência de vídeo dinâmica, com os convidados no centro da cena. Um giro divertido para reviver a energia da festa de todos os ângulos.</p>
-              <ul class="benefit-list">
+              <ul class="service-offering-benefits-list">
                 <li><span aria-hidden="true">✳</span> Vídeos criativos e cheios de movimento</li>
                 <li><span aria-hidden="true">✳</span> Uma atração para curtir em grupo</li>
                 <li><span aria-hidden="true">✳</span> Um jeito diferente de guardar o momento</li>
               </ul>
-              <a class="text-link" href="#orcamentos">Quero saber mais <span aria-hidden="true">→</span></a>
+              <a class="in-page-action-link" href="#service-pricing-section">Quero saber mais <span aria-hidden="true">→</span></a>
             </div>
-            <span class="service-watermark" aria-hidden="true">02</span>
+            <span class="service-offering-number-decoration" aria-hidden="true">02</span>
           </article>
         </div>
       </section>
 
-      <section class="difference section-pad" aria-labelledby="difference-title">
-        <div class="container">
-          <div class="difference-header reveal">
-            <span class="section-index">03 / É diferente porque é seu</span>
-            <h2 id="difference-title">A gente cuida da experiência.<br /><span>Você vive a celebração.</span></h2>
+      <section class="service-benefits-section section-vertical-spacing" aria-labelledby="service-benefits-title">
+        <div class="site-layout-container">
+          <div class="service-benefits-heading scroll-reveal">
+            <span class="content-section-label">03 / É diferente porque é seu</span>
+            <h2 id="service-benefits-title">A gente cuida da experiência.<br /><span>Você vive a celebração.</span></h2>
           </div>
-          <div class="difference-grid">
-            <article class="difference-item reveal">
-              <span class="difference-icon" aria-hidden="true">
+          <div class="service-benefits-grid">
+            <article class="service-benefit-card scroll-reveal">
+              <span class="service-benefit-icon" aria-hidden="true">
                 <svg viewBox="0 0 48 48" fill="none"><path d="M24 7v34M7 24h34M12 12l24 24m0-24L12 36" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="1.5"/></svg>
               </span>
               <h3>Todo mundo participa</h3>
               <p>Experiências interativas que convidam as pessoas a se aproximar e curtir juntas.</p>
             </article>
-            <article class="difference-item reveal reveal-delay-1">
-              <span class="difference-icon" aria-hidden="true">
+            <article class="service-benefit-card scroll-reveal scroll-reveal--delay-1">
+              <span class="service-benefit-icon" aria-hidden="true">
                 <svg viewBox="0 0 48 48" fill="none"><path d="M24 39S8 30 8 18a8 8 0 0 1 16-2 8 8 0 0 1 16 2c0 12-16 21-16 21Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M24 14v8m-4-4h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
               </span>
               <h3>Do seu jeito</h3>
               <p>Detalhes e lembranças que acompanham o clima e a personalidade da celebração.</p>
             </article>
-            <article class="difference-item reveal reveal-delay-2">
-              <span class="difference-icon" aria-hidden="true">
+            <article class="service-benefit-card scroll-reveal scroll-reveal--delay-2">
+              <span class="service-benefit-icon" aria-hidden="true">
                 <svg viewBox="0 0 48 48" fill="none"><path d="M24 6 27.8 18.2 40 22l-12.2 3.8L24 38l-3.8-12.2L8 22l12.2-3.8L24 6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m37 31 1.8 5.2L44 38l-5.2 1.8L37 45l-1.8-5.2L30 38l5.2-1.8L37 31Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
               </span>
               <h3>Uma memória que fica</h3>
               <p>Mais do que uma atração, um jeito gostoso de prolongar a alegria depois da festa.</p>
             </article>
-            <article class="difference-item reveal reveal-delay-3">
-              <span class="difference-icon" aria-hidden="true">
+            <article class="service-benefit-card scroll-reveal scroll-reveal--delay-3">
+              <span class="service-benefit-icon" aria-hidden="true">
                 <svg viewBox="0 0 48 48" fill="none"><rect x="7" y="12" width="34" height="27" rx="4" stroke="currentColor" stroke-width="1.6"/><path d="M17 12 20 7h8l3 5m-7 7a7 7 0 1 0 0 14 7 7 0 0 0 0-14Z" stroke="currentColor" stroke-width="1.6"/></svg>
               </span>
               <h3>Cabe na sua celebração</h3>
@@ -213,166 +226,166 @@
         </div>
       </section>
 
-      <section class="gallery section-pad" id="galeria" aria-labelledby="gallery-title">
-        <div class="container">
-          <div class="section-heading gallery-heading reveal">
+      <section class="event-gallery-section section-vertical-spacing" id="event-gallery-section" aria-labelledby="event-gallery-title">
+        <div class="site-layout-container">
+          <div class="content-section-heading event-gallery-heading scroll-reveal">
             <div>
-              <span class="section-index">04 / Um pouco do que acontece</span>
-              <h2 id="gallery-title">Sorrisos que merecem<br /><span>um replay.</span></h2>
+              <span class="content-section-label">04 / Um pouco do que acontece</span>
+              <h2 id="event-gallery-title">Sorrisos que merecem<br /><span>um replay.</span></h2>
             </div>
             <p>Cada celebração tem seu jeito. A alegria de viver o momento é a mesma.</p>
           </div>
-          <div class="gallery-grid">
-            <button class="gallery-item gallery-item-tall reveal" type="button" data-lightbox="0" aria-label="Ampliar foto de celebração de casamento">
+          <div class="event-gallery-grid">
+            <button class="event-gallery-image-button event-gallery-image-button--tall scroll-reveal" type="button" aria-label="Ampliar foto de celebração de casamento">
               <img src="./imagens/img4.jpeg" alt="Celebração elegante preparada para uma ocasião especial" loading="lazy" />
-              <span class="gallery-caption">Uma noite para celebrar <span aria-hidden="true">↗</span></span>
+              <span class="event-gallery-image-caption">Uma noite para celebrar <span aria-hidden="true">↗</span></span>
             </button>
-            <button class="gallery-item reveal reveal-delay-1" type="button" data-lightbox="1" aria-label="Ampliar foto de convidados em uma festa">
+            <button class="event-gallery-image-button scroll-reveal scroll-reveal--delay-1" type="button" aria-label="Ampliar foto de convidados em uma festa">
               <img src="./imagens/img5.jpeg" alt="Convidados reunidos durante uma festa" loading="lazy" />
-              <span class="gallery-caption">Junto é mais divertido <span aria-hidden="true">↗</span></span>
+              <span class="event-gallery-image-caption">Junto é mais divertido <span aria-hidden="true">↗</span></span>
             </button>
-            <button class="gallery-item reveal reveal-delay-2" type="button" data-lightbox="2" aria-label="Ampliar foto de decoração festiva">
+            <button class="event-gallery-image-button scroll-reveal scroll-reveal--delay-2" type="button" aria-label="Ampliar foto de decoração festiva">
               <img src="./imagens/img6.jpeg" alt="Salão decorado para receber uma celebração" loading="lazy" />
-              <span class="gallery-caption">Tudo pronto para acontecer <span aria-hidden="true">↗</span></span>
+              <span class="event-gallery-image-caption">Tudo pronto para acontecer <span aria-hidden="true">↗</span></span>
             </button>
-            <button class="gallery-item reveal" type="button" data-lightbox="3" aria-label="Ampliar foto de evento ao ar livre">
+            <button class="event-gallery-image-button scroll-reveal" type="button" aria-label="Ampliar foto de evento ao ar livre">
               <img src="./imagens/img7.jpeg" alt="Amigos curtindo um momento especial ao ar livre" loading="lazy" />
-              <span class="gallery-caption">Histórias em boa companhia <span aria-hidden="true">↗</span></span>
+              <span class="event-gallery-image-caption">Histórias em boa companhia <span aria-hidden="true">↗</span></span>
             </button>
-            <button class="gallery-item gallery-item-wide reveal reveal-delay-1" type="button" data-lightbox="4" aria-label="Ampliar foto de pista de dança">
+            <button class="event-gallery-image-button event-gallery-image-button--wide scroll-reveal scroll-reveal--delay-1" type="button" aria-label="Ampliar foto de pista de dança">
               <img src="./imagens/img8.jpeg" alt="Pista de dança em festa com luzes coloridas" loading="lazy" />
-              <span class="gallery-caption">A energia fica na lembrança <span aria-hidden="true">↗</span></span>
+              <span class="event-gallery-image-caption">A energia fica na lembrança <span aria-hidden="true">↗</span></span>
             </button>
           </div>
-          <p class="gallery-note">Imagens ilustrativas de celebrações. Cada evento é único.</p>
+          <p class="event-gallery-disclaimer">Imagens ilustrativas de celebrações. Cada evento é único.</p>
         </div>
       </section>
 
-      <section class="about section-pad" id="sobre" aria-labelledby="about-title">
-        <div class="container about-layout">
-          <div class="about-visual reveal">
-            <div class="about-photo-main">
+      <section class="company-story-section section-vertical-spacing" id="company-story-section" aria-labelledby="company-story-title">
+        <div class="site-layout-container company-story-layout">
+          <div class="company-story-visual scroll-reveal">
+            <div class="company-story-primary-photo">
               <img src="./imagens/img9.jpeg" alt="Amigos reunidos compartilhando um momento de alegria" loading="lazy" />
             </div>
-            <div class="about-photo-detail">
+            <div class="company-story-secondary-photo">
               <img src="./imagens/img1.jpeg" alt="Pessoas celebrando juntas em um evento" loading="lazy" />
             </div>
-            <span class="about-graphic" aria-hidden="true">✳</span>
+            <span class="company-story-decoration" aria-hidden="true">✳</span>
           </div>
-          <div class="about-copy reveal reveal-delay-1">
-            <span class="section-index">05 / Prazer, somos a Story-Photo</span>
-            <h2 id="about-title">A gente acredita<br />que <span>celebrar</span> é<br />uma arte.</h2>
+          <div class="company-story-copy scroll-reveal scroll-reveal--delay-1">
+            <span class="content-section-label">05 / Prazer, somos a Story-Photo</span>
+            <h2 id="company-story-title">A gente acredita<br />que <span>celebrar</span> é<br />uma arte.</h2>
             <p>A Story-Photo nasceu para transformar eventos em experiências ainda mais especiais. Com soluções interativas de fotografia e vídeos 360°, proporcionamos momentos de diversão e lembranças que podem ser guardadas para sempre.</p>
-            <p class="about-signoff">Seu momento merece ser vivido — e revivido.</p>
-            <a class="text-link" href="#contato">Vamos conversar? <span aria-hidden="true">→</span></a>
+            <p class="company-story-signoff">Seu momento merece ser vivido — e revivido.</p>
+            <a class="in-page-action-link" href="#contact-cta-section">Vamos conversar? <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </section>
 
-      <section class="quotes section-pad" aria-labelledby="quotes-title">
-        <div class="container quotes-layout reveal">
+      <section class="customer-testimonials-section section-vertical-spacing" aria-labelledby="customer-testimonials-title">
+        <div class="site-layout-container customer-testimonials-layout scroll-reveal">
           <div>
-            <span class="section-index">06 / Histórias de quem celebrou</span>
-            <h2 id="quotes-title">A melhor parte?<br /><span>É ouvir de você.</span></h2>
+            <span class="content-section-label">06 / Histórias de quem celebrou</span>
+            <h2 id="customer-testimonials-title">A melhor parte?<br /><span>É ouvir de você.</span></h2>
           </div>
-          <div class="quote-placeholder">
-            <span class="quote-mark" aria-hidden="true">“</span>
+          <div class="customer-testimonials-placeholder">
+            <span class="customer-testimonials-quote-mark" aria-hidden="true">“</span>
             <p>Este espaço está reservado para relatos reais de clientes Story-Photo.</p>
-            <span class="quote-caption">Em breve, histórias para compartilhar.</span>
+            <span class="customer-testimonials-status">Em breve, histórias para compartilhar.</span>
           </div>
         </div>
       </section>
 
-      <section class="pricing section-pad" id="orcamentos" aria-labelledby="pricing-title">
-        <div class="container">
-          <div class="section-heading pricing-heading reveal">
+      <section class="service-pricing-section section-vertical-spacing" id="service-pricing-section" aria-labelledby="service-pricing-title">
+        <div class="site-layout-container">
+          <div class="content-section-heading service-pricing-heading scroll-reveal">
             <div>
-              <span class="section-index">07 / Vamos planejar juntos?</span>
-              <h2 id="pricing-title">Uma experiência<br /><span>com a cara do seu evento.</span></h2>
+              <span class="content-section-label">07 / Vamos planejar juntos?</span>
+              <h2 id="service-pricing-title">Uma experiência<br /><span>com a cara do seu evento.</span></h2>
             </div>
             <p>Cada celebração é diferente. Conte pra gente o que está planejando e preparemos uma proposta para você.</p>
           </div>
-          <div class="pricing-grid">
-            <article class="price-card reveal">
-              <span class="price-icon" aria-hidden="true">◎</span>
-              <span class="price-label">01 — Fotografia</span>
+          <div class="service-packages-grid">
+            <article class="service-package-card scroll-reveal">
+              <span class="service-package-icon" aria-hidden="true">◎</span>
+              <span class="service-package-category">01 — Fotografia</span>
               <h3>Totem<br />Fotográfico</h3>
               <p>Uma atração interativa e recordações especiais para os seus convidados.</p>
-              <div class="price-amount">Solicite um orçamento <span>personalizado</span></div>
-              <a class="button button-outline" href="https://wa.me/5511985868884?text=Ol%C3%A1%21%20Conheci%20a%20Story-Photo%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20meu%20evento.">Consultar disponibilidade <span aria-hidden="true">↗</span></a>
+              <div class="service-package-quote-prompt">Solicite um orçamento <span>personalizado</span></div>
+              <a class="action-button action-button--outlined" href="https://wa.me/5511985868884?text=Ol%C3%A1%21%20Conheci%20a%20Story-Photo%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20meu%20evento.">Consultar disponibilidade <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="price-card price-card-featured reveal reveal-delay-1">
-              <span class="featured-badge">Experiência em movimento</span>
-              <span class="price-icon" aria-hidden="true">↻</span>
-              <span class="price-label">02 — Vídeo</span>
+            <article class="service-package-card service-package-card--featured scroll-reveal scroll-reveal--delay-1">
+              <span class="featured-package-label">Experiência em movimento</span>
+              <span class="service-package-icon" aria-hidden="true">↻</span>
+              <span class="service-package-category">02 — Vídeo</span>
               <h3>Plataforma<br />360°</h3>
               <p>Um giro no centro da festa para guardar a energia de todos os ângulos.</p>
-              <div class="price-amount">Solicite um orçamento <span>personalizado</span></div>
-              <a class="button button-coral" href="https://wa.me/5511985868884?text=Ol%C3%A1%21%20Conheci%20a%20Story-Photo%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20meu%20evento.">Consultar disponibilidade <span aria-hidden="true">↗</span></a>
+              <div class="service-package-quote-prompt">Solicite um orçamento <span>personalizado</span></div>
+              <a class="action-button action-button--coral" href="https://wa.me/5511985868884?text=Ol%C3%A1%21%20Conheci%20a%20Story-Photo%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20meu%20evento.">Consultar disponibilidade <span aria-hidden="true">↗</span></a>
             </article>
-            <article class="price-card reveal reveal-delay-2">
-              <span class="price-icon" aria-hidden="true">✳</span>
-              <span class="price-label">03 — Experiência completa</span>
+            <article class="service-package-card scroll-reveal scroll-reveal--delay-2">
+              <span class="service-package-icon" aria-hidden="true">✳</span>
+              <span class="service-package-category">03 — Experiência completa</span>
               <h3>Os dois,<br />juntos</h3>
               <p>Combine foto e vídeo 360° para tornar a celebração ainda mais memorável.</p>
-              <div class="price-amount">Solicite um orçamento <span>personalizado</span></div>
-              <a class="button button-outline" href="https://wa.me/5511985868884?text=Ol%C3%A1%21%20Conheci%20a%20Story-Photo%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20meu%20evento.">Consultar disponibilidade <span aria-hidden="true">↗</span></a>
+              <div class="service-package-quote-prompt">Solicite um orçamento <span>personalizado</span></div>
+              <a class="action-button action-button--outlined" href="https://wa.me/5511985868884?text=Ol%C3%A1%21%20Conheci%20a%20Story-Photo%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20meu%20evento.">Consultar disponibilidade <span aria-hidden="true">↗</span></a>
             </article>
           </div>
-          <p class="pricing-footnote">Os valores variam de acordo com os detalhes do evento. Consulte condições pelo WhatsApp.</p>
+          <p class="service-pricing-disclaimer">Os valores variam de acordo com os detalhes do evento. Consulte condições pelo WhatsApp.</p>
         </div>
       </section>
 
-      <section class="final-cta" id="contato" aria-labelledby="cta-title">
-        <div class="cta-orb cta-orb-one" aria-hidden="true"></div>
-        <div class="cta-orb cta-orb-two" aria-hidden="true"></div>
-        <div class="container cta-content reveal">
-          <span class="cta-kicker"><span aria-hidden="true">✳</span> Um evento só seu</span>
-          <h2 id="cta-title">Seu evento merece<br /><span>momentos inesquecíveis!</span></h2>
+      <section class="contact-cta-section" id="contact-cta-section" aria-labelledby="contact-cta-title">
+        <div class="contact-cta-decoration contact-cta-decoration--upper-left" aria-hidden="true"></div>
+        <div class="contact-cta-decoration contact-cta-decoration--lower-right" aria-hidden="true"></div>
+        <div class="site-layout-container contact-cta-content scroll-reveal">
+          <span class="contact-cta-eyebrow"><span aria-hidden="true">✳</span> Um evento só seu</span>
+          <h2 id="contact-cta-title">Seu evento merece<br /><span>momentos inesquecíveis!</span></h2>
           <p>Entre em contato com a Story-Photo e descubra como podemos tornar sua celebração ainda mais especial.</p>
-          <a class="button button-light" href="https://wa.me/5511985868884?text=Ol%C3%A1%21%20Conheci%20a%20Story-Photo%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20meu%20evento.">
+          <a class="action-button action-button--light" href="https://wa.me/5511985868884?text=Ol%C3%A1%21%20Conheci%20a%20Story-Photo%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20meu%20evento.">
             <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20.52 3.48A11.78 11.78 0 0 0 12.13 0C5.62 0 .32 5.3.32 11.82c0 2.08.54 4.12 1.57 5.92L.22 24l6.42-1.68a11.8 11.8 0 0 0 5.49 1.36h.01c6.51 0 11.81-5.3 11.82-11.82a11.78 11.78 0 0 0-3.44-8.38ZM12.14 21.7a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.81 1 1.02-3.72-.24-.38a9.88 9.88 0 0 1-1.52-5.19c0-5.48 4.46-9.94 9.95-9.94a9.9 9.9 0 0 1 7.04 2.92 9.9 9.9 0 0 1 2.91 7.05c0 5.49-4.46 9.95-9.95 9.95Zm5.46-7.45c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.96 1.17-.18.2-.35.23-.65.08-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.13.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.53.08-.8.38-.28.3-1.05 1.02-1.05 2.49s1.08 2.88 1.23 3.08c.15.2 2.12 3.24 5.14 4.55.72.31 1.28.5 1.71.63.72.23 1.38.2 1.9.12.58-.09 1.77-.73 2.02-1.43.25-.7.25-1.3.17-1.43-.08-.13-.28-.2-.58-.35Z"/></svg>
             Solicitar orçamento pelo WhatsApp <span aria-hidden="true">↗</span>
           </a>
-          <span class="cta-contact-note">Vamos adorar conhecer os planos para o seu evento.</span>
+          <span class="contact-cta-contact-note">Vamos adorar conhecer os planos para o seu evento.</span>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div class="container footer-main">
-        <div class="footer-brand">
-          <a class="brand brand-footer" href="#inicio" aria-label="Story-Photo — voltar ao início">
-            <span class="brand-mark" aria-hidden="true">
+      <div class="site-layout-container site-footer-content">
+        <div class="site-footer-brand">
+          <a class="story-photo-brand story-photo-brand--footer" href="#home" aria-label="Story-Photo — voltar ao início">
+            <span class="story-photo-brand-symbol" aria-hidden="true">
               <svg viewBox="0 0 42 42" fill="none"><rect x="2" y="2" width="38" height="38" rx="13" stroke="currentColor" stroke-width="2.4"/><circle cx="21" cy="21" r="7" stroke="currentColor" stroke-width="2.4"/><path d="M29.5 12.5h.02" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M21 7v4M21 31v4M7 21h4M31 21h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
             </span>
-            <span class="brand-name">story<span>-</span>photo<small>momentos que ficam</small></span>
+            <span class="story-photo-brand-wordmark">story<span>-</span>photo<small>momentos que ficam</small></span>
           </a>
           <p>Experiências interativas e lembranças especiais para celebrar cada momento.</p>
         </div>
-        <div class="footer-links">
-          <span class="footer-heading">Explore</span>
-          <a href="#servicos">Serviços</a>
-          <a href="#galeria">Galeria</a>
-          <a href="#sobre">Sobre nós</a>
-          <a href="#orcamentos">Orçamentos</a>
+        <div class="site-footer-link-list">
+          <span class="site-footer-column-heading">Explore</span>
+          <a href="#service-offerings-section">Serviços</a>
+          <a href="#event-gallery-section">Galeria</a>
+          <a href="#company-story-section">Sobre nós</a>
+          <a href="#service-pricing-section">Orçamentos</a>
         </div>
-        <div class="footer-links footer-social">
-          <span class="footer-heading">Vamos conversar?</span>
+        <div class="site-footer-link-list site-footer-social-links">
+          <span class="site-footer-column-heading">Vamos conversar?</span>
           <a href="https://www.instagram.com/storyphoto.ofc/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
           <a href="https://wa.me/5511985868884?text=Ol%C3%A1%21%20Conheci%20a%20Story-Photo%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20meu%20evento." target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
-          <span class="footer-phone">(11) 98586-8884</span>
+          <span class="site-footer-phone-number">(11) 98586-8884</span>
         </div>
       </div>
-      <div class="container footer-bottom">
-        <span>© <span id="current-year">2026</span> Story-Photo. Todos os direitos reservados.</span>
-        <a href="#topo">Voltar ao topo <span aria-hidden="true">↑</span></a>
+      <div class="site-layout-container site-footer-legal-row">
+        <span>© <span id="copyright-year-display">2026</span> Story-Photo. Todos os direitos reservados.</span>
+        <a href="#page-top">Voltar ao topo <span aria-hidden="true">↑</span></a>
         <span>Feito para celebrar boas histórias <span aria-hidden="true">✳</span></span>
       </div>
     </footer>
 
     <a
-      class="whatsapp-float"
+      class="floating-whatsapp-contact-link"
       href="https://wa.me/5511985868884?text=Ol%C3%A1%21%20Conheci%20a%20Story-Photo%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20meu%20evento."
       target="_blank"
       rel="noopener noreferrer"
@@ -381,10 +394,10 @@
       <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20.52 3.48A11.78 11.78 0 0 0 12.13 0C5.62 0 .32 5.3.32 11.82c0 2.08.54 4.12 1.57 5.92L.22 24l6.42-1.68a11.8 11.8 0 0 0 5.49 1.36h.01c6.51 0 11.81-5.3 11.82-11.82a11.78 11.78 0 0 0-3.44-8.38ZM12.14 21.7a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.81 1 1.02-3.72-.24-.38a9.88 9.88 0 0 1-1.52-5.19c0-5.48 4.46-9.94 9.95-9.94a9.9 9.9 0 0 1 7.04 2.92 9.9 9.9 0 0 1 2.91 7.05c0 5.49-4.46 9.95-9.95 9.95Z"/></svg>
     </a>
 
-    <dialog class="lightbox" aria-label="Visualização ampliada da foto">
-      <button class="lightbox-close" type="button" aria-label="Fechar imagem">×</button>
+    <dialog class="gallery-lightbox-dialog" aria-label="Visualização ampliada da foto">
+      <button class="gallery-lightbox-close-button" type="button" aria-label="Fechar imagem">×</button>
       <img src="" alt="" />
-      <p class="lightbox-caption"></p>
+      <p class="gallery-lightbox-caption"></p>
     </dialog>
   </body>
 </html>
