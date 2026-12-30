@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://storyphoto.com.br/sitemap.xml
+Sitemap: https://www.storyphoto.com.br/sitemap.xml
